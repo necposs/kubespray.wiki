@@ -1,3 +1,5 @@
+1.28 に上げたときの PR はこちら https://github.com/kubernetes-sigs/kubespray/pull/10390
+
 ## バージョン確認
 
 roles/kubespray-defaults/defaults/main/download.yml を修正
