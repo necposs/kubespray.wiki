@@ -31,5 +31,47 @@ k8s アップデート時に主にチェックが必要なのは以下である�
 * kubectl
 * kubeadm
 
+### スクリプト
 
+```
+#!/bin/bash
+
+download() {
+    url=$1
+
+    basename=$(basename $url)
+
+    if [ -e $basename.sha256 ] || [ -e $basename ]; then
+        return
+    fi
+    echo "==> download $url.sha256"
+    curl -SLO $url.sha256 || {
+        echo "download error"
+    }
+    #if [ -e $basename.sha256 ]; then
+    #return
+    #fi
+    echo "==> download $url"
+    curl -SLO $url
+}
+
+check() {
+    name=$1
+    ver=$2
+    urltemplate=$3
+
+    for arch in arm arm64 amd64 ppc64le; do
+        u=$(echo $urltemplate | sed "s/VERSION/$ver/g" | sed "s/ARCH/$arch/g")
+        download $u
+    done
+}
+
+# SYSTEM: linux
+# ARCH: arm, arm64, amd64, ppc64le
+check crictl v1.29.0 https://github.com/kubernetes-sigs/cri-tools/releases/download/VERSION/crictl-VERSION-linux-ARCH.tar.gz
+check crio v1.29.0 https://storage.googleapis.com/cri-o/artifacts/cri-o.ARCH.VERSION.tar.gz
+check kubelet v1.29.0 https://dl.k8s.io/release/VERSION/bin/linux/ARCH/kubelet
+check kubectl v1.29.0 https://dl.k8s.io/release/VERSION/bin/linux/ARCH/kubectl
+check kubeadm v1.29.0 https://dl.k8s.io/release/VERSION/bin/linux/ARCH/kubeadm
+```
 
