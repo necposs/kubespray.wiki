@@ -1,6 +1,21 @@
 ## バージョン確認
 
-kubeadm config images list
+roles/kubespray-defaults/defaults/main/download.yml を修正
+
+k8s バージョンに対応する各種モジュールバージョンを定義する。
+
+具体的には以下である。また対応バージョンも調べないといけない。
+
+* etcd
+** 対応バージョンは kubeadm で調べられる
+**   $ kubeadm config images list
+* crictl
+** k8s と同じバージョンのはず
+* crio
+** k8s と同じバージョンである
+* snapshot_controller
+** https://kubernetes-csi.github.io/docs/snapshot-controller.html を見る
+** 最新版コンテナイメージ名変わってる。。。
 
 ## チェックサム
  
