@@ -38,10 +38,18 @@ k8s アップデート時に主にチェックが必要なのは以下である�
 
 download() {
     url=$1
+    dest=$2
+
+    if [ ! -d $dest ]; then
+        mkdir $dest || exit 1
+    fi
+
+    cd $dest
 
     basename=$(basename $url)
 
-    if [ -e $basename.sha256 ] || [ -e $basename ]; then
+    if [ -e $basename.sha256 ] && [ -e $basename ]; then
+        cd ..
         return
     fi
     echo "==> download $url.sha256"
@@ -53,6 +61,9 @@ download() {
     #fi
     echo "==> download $url"
     curl -SLO $url
+
+    cd ..
+    return
 }
 
 check() {
@@ -62,7 +73,7 @@ check() {
 
     for arch in arm arm64 amd64 ppc64le; do
         u=$(echo $urltemplate | sed "s/VERSION/$ver/g" | sed "s/ARCH/$arch/g")
-        download $u
+        download $u $arch
     done
 }
 
