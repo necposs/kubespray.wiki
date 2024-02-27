@@ -33,6 +33,8 @@ k8s アップデート時に主にチェックが必要なのは以下である�
 
 ### スクリプト
 
+Gist -> https://gist.github.com/tmurakam/40a55679389e8638371586715f21d0f5
+
 ```
 #!/bin/bash
 
