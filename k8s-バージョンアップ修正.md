@@ -34,3 +34,7 @@ k8s アップデート時に主にチェックが必要なのは以下である�
 ### スクリプト
 
 Gist -> https://gist.github.com/tmurakam/40a55679389e8638371586715f21d0f5
+
+### Kubespray 標準スクリプト
+
+scripts/download_hash.sh にある。
