@@ -13,9 +13,15 @@ download_hash.py という Python で書き直されたものもあるが、kube
 
 * get_versions
   - 各コンポーネントのバージョン番号を取得する
-  - 引数は type, name, version_func で、version_func は省略可能
+  - 引数は type, name, version_func
+  - version_func は省略可能。省略した場合は limit_version となる
   - 今のところ type に指定できるのは github_tags だけ
   - 実際のバージョン取得は "_get_$type" 関数にデリゲートされる
 * _get_github_tags
   - get_versions から呼び出される。Github のタグからバージョンを取得する関数
   - tag は https://api.github.com/repos/${name}/tags?per_page=50 から取ってくる
+  - tag を取ってきたあと、version_func をパイプに通す
+* version_func に指定する関数としては以下のものがある
+  - limit_version
+    - バージョン数を制限する関数
+    - 取得するバージョン個数(デフォルトで最新7個)、バージョンのフィルタ関数(デフォルトはfilter_version)を指定する
