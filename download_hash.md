@@ -15,7 +15,8 @@ download_hash.py という Python で書き直されたものもあるが、kube
 
 kube_version_min_required の値を取り出して kube_min_version に設定する。
 (この値は /roles/kubespray-defaults/defaults/main/main.yml に定義されている)
-このバージョンより下のバージョンは取得されない(後述する min_version で切り捨てている)
+
+このバージョンより下のバージョンは取得されない(後述する min_version 関数で切り捨てている)
 
 ## バージョン取得関連の関数
 
