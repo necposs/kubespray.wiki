@@ -11,6 +11,8 @@ download_hash.py という Python で書き直されたものもあるが、kube
 
 結構長い。以下各関数の分析
 
+## バージョン取得関連の関数
+
 * get_versions
   - 各コンポーネントのバージョン番号を取得する
   - 引数は type, name, version_func
