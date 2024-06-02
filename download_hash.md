@@ -55,3 +55,10 @@ kube_version_min_required の値を取り出して kube_min_version に設定す
     - "sha256" の場合はそのファイルを cat して第2カラムを awk で取り出すだけ
     - "sha256sum" の場合は、ファイル内に os/arch 毎に複数行が含まれる場合があるので、grep で必要な行だけ取り出す
   - そうでない場合はファイル本体を取得して sha256sum でハッシュ計算する
+* 個別関数
+  - 上記 get_checksums では対応できないパッケージの場合は個別関数がある
+  - get_crictl_checksums
+  - get_k8_checksums
+  - get_calico_crds_archive_checksums
+  - get_krew_archive_checksums
+  - get_containerd_archive_checksums
