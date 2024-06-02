@@ -57,8 +57,11 @@ kube_version_min_required の値を取り出して kube_min_version に設定す
   - そうでない場合はファイル本体を取得して sha256sum でハッシュ計算する
 * 個別関数
   - 上記 get_checksums では対応できないパッケージの場合は個別関数がある
-  - get_crictl_checksums
   - get_k8_checksums
+    - kubeadm, kubectl, kubelet 用
+    - 1.27以前は arm 用パッケージが存在しなかったので、ここだけ特別扱いしている
+  - get_crictl_checksums
+    - 1.29以前 arm パッケージなし
   - get_calico_crds_archive_checksums
   - get_krew_archive_checksums
   - get_containerd_archive_checksums
