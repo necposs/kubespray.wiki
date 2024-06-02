@@ -25,3 +25,6 @@ download_hash.py という Python で書き直されたものもあるが、kube
   - limit_version
     - バージョン数を制限する関数
     - 取得するバージョン個数(デフォルトで最新7個)、バージョンのフィルタ関数(デフォルトはfilter_version)を指定する
+      - filter_version は vX.Y.Z 形式のバージョンだけを通過させる
+  - min_version
+    - 引数に指定されたバージョン以下のバージョンを切り捨てる
