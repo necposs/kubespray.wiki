@@ -37,3 +37,11 @@ kube_version_min_required の値を取り出して kube_min_version に設定す
       - filter_version は vX.Y.Z 形式のバージョンだけを通過させる
   - min_version
     - 引数に指定されたバージョン以下のバージョンを切り捨てる
+
+## チェックサム取得関数
+
+* get_checksums
+  - 汎用関数。
+  - 各アーキテクチャ (arm, arm64, amd64, ppc64le) 毎にチェックサムを取得する
+  - バイナリ毎に、スキップするアーキテクチャを個別している(ここはちょっときたない)
+  - チェックサム取得本体は _get_checksum で行う
