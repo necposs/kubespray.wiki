@@ -6,3 +6,16 @@ download_hash.sh がメインの模様。
 download_hash.py という Python で書き直されたものもあるが、kubeadm/kubelet/kubectl しかサポートされていない
 
 # download_hash.sh 分析
+
+/roles/kubespray-defaults/defaults/main/checksums.yml を更新するスクリプト
+
+結構長い。以下各関数の分析
+
+* get_versions
+  - 各コンポーネントのバージョン番号を取得する
+  - 引数は type, name, version_func で、version_func は省略可能
+  - 今のところ type に指定できるのは github_tags だけ
+  - 実際のバージョン取得は "_get_$type" 関数にデリゲートされる
+* _get_github_tags
+  - get_versions から呼び出される。Github のタグからバージョンを取得する関数
+  - tag は https://api.github.com/repos/${name}/tags?per_page=50 から取ってくる
