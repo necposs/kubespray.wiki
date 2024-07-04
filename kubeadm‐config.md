@@ -11,6 +11,8 @@ https://github.com/kubernetes-sigs/kubespray/issues/11350
 
 * allow-experimental-upgrades
 * certificate-renewal 
+  - [UpgradeNodeConfiguration](https://pkg.go.dev/k8s.io/kubernetes/cmd/kubeadm/app/apis/kubeadm#UpgradeNodeConfiguration) の CertificateRenewal にある
 * etcd-upgrade 
+  - [UpgradeNodeConfiguration](https://pkg.go.dev/k8s.io/kubernetes/cmd/kubeadm/app/apis/kubeadm#UpgradeNodeConfiguration) の EtcdUpgrade にある
 * force 
 * yes
