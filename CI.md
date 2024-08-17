@@ -16,6 +16,16 @@ CI のメモ
 
 * .job
   - 一番親？っぽい Job
-  - コンテナを使う。コンテナイメージは $CI_REGISTRY_IMAGE/pipeline:${CI_PIPELINE_ID}-${CI_COMMIT_SHORT_SHA}
+  - コンテナを使う。コンテナイメージは "$CI_REGISTRY_IMAGE/pipeline:${CI_PIPELINE_ID}-${CI_COMMIT_SHORT_SHA}"
+    - このイメージは build.yml の .build-container ジョブで作られる
+
+# 共通 Job
+
+* .build-container
+  - PIPELINE_IMAGE をビルドする job。build フェーズで実行される
+  - kaniko executor でコンテナをビルドするらしい。Dockerfile はトップレベルディレクトリにある。
+
+
+
 
 
