@@ -12,7 +12,9 @@ CI のメモ
   - deploy-extended
 * Job は継承関係を設定できる。'extends' で親 Job を指定する
 
-# 基底 Job
+# テンプレート (基底 Job)
+
+'.' で始まる Job は隠し Job であり、そのまま実行されない。親 Job (テンプレート) として使う
 
 * .job
   - 一番親？っぽい Job
@@ -21,7 +23,7 @@ CI のメモ
 * .job-moderated
   - .job を継承。依存関係 (needs) を追加しただけ
 * .testcases
-  - テストケースを実行する Job
+  - テストケースを実行する親 Job
   - .job-moderated を継承
   - tests/scripts にある rebase.sh, testcases_prepare.sh, testcases_run.sh, testcases_cleanup.sh を実行する
 
