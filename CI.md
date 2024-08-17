@@ -58,6 +58,16 @@ CI のメモ
     - pip で必要なパッケージをインストール
     - Vagrant をインストールする
 
+# Testcases
 
+実行は tests/scripts/testcases_run.sh がメイン処理である。
 
+CI platform の生成は、make で行う。これは tests/Makefile にある
+
+* create-packet
+  - Ansible で tests/cloud_playbooks/create-packet.yml playbook を実行する
+* create-tf
+  - tests/scripts/create-tf.sh を実行する
+* create-vagrant
+  - vagrant up を実行する
 
