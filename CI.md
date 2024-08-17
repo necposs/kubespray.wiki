@@ -42,8 +42,11 @@ CI のメモ
     - pip で必要なパッケージをインストール
     - Vagrant をインストールする
 
+# 共通 Job
 
-
+* ci-not-authorized
+  - CI が許可されてるかどうかを最初に確認する Job。build フェーズで実行される
+  - PRラベルに必要なものがついているか(ok-to-test/lgtm/approved)、または schedule/trigger かどうか、master ブランチかどうか、などをチェックする
 
 
 
