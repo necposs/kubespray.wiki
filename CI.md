@@ -23,7 +23,12 @@ CI のメモ
 
 * .build-container
   - PIPELINE_IMAGE をビルドする job。build フェーズで実行される
-  - kaniko executor でコンテナをビルドするらしい。Dockerfile はトップレベルディレクトリにある。
+  - kaniko executor でコンテナをビルドするらしい。
+  - Dockerfile はトップレベルディレクトリにある。
+    - Ubuntu 22.04 がベース
+    - curl とか python3 とか
+    - pip で requirements.txt のパッケージインストール
+    - Kubespray のファイルを全部コンテナにコピーしてぶちこむ
 
 
 
