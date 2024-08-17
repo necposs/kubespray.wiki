@@ -74,4 +74,19 @@ CI のメモ
 テストは、以下の内容を順次行う。
 
 * cluster.yml を実行し、クラスタデプロイを実行する
+* UPGRADE_TEST が 'basic', 'graceful' の場合、upgrade 用の playbook を実行する
+  - ただし前バージョンからのアップグレードではない
+* RECOVER_CONTROL_PLANE_TEST=true の場合、reset.yml, recover-control-play.yml を実行する
+* Job名に 'collection' が含まれる場合、ansible-galaxy の collection build, collection install を実行する
+* tests/testcases ディレクトリにある以下の test case を実行する
+  - 010_check-apiserver.yml
+  - 015_check_nodes-ready.yml
+  - 020_check-pods.running.yml
+  - 030_check-network.yml
+  - 040_check-network-adv.yml
+  - 100_check-k8s-conformance.yml
+* IDEMPOT_CHECK=true の場合、冪等性テストを行う
+* REMOVE_NODE_CHECK=true の場合、remove-node.yml をテストする
+* RESET_CHECK=true の場合、reset.yml をテストする
+
 
