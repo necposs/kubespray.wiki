@@ -111,3 +111,15 @@ CI のメモ
   - PERIODIC_CI_ENABLED=true の場合にのみ実行される
 
 各 Job を ansible-playbook で実行する際、上述の通り files/{ジョブ名}.yml の内容が -e で取り込まれる
+
+# molecule
+
+TODO
+
+# terraform
+
+TODO
+
+# vagrant
+
+TODO
