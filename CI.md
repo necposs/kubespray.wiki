@@ -71,6 +71,7 @@ CI のメモ
   - tests/scripts/create-tf.sh を実行する
 * create-vagrant
   - vagrant up を実行する
+  - このとき、test/files/{ジョブ名}.rb の内容が設定ファイルとして読み込まれる
 
 テストは、以下の内容を順次行う。
 
