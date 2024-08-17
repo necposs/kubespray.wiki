@@ -1,5 +1,9 @@
 CI のメモ
 
+# リンク
+
+* [Ci-setup](https://kubespray.io/#/docs/developers/ci-setup)
+
 # 基本
 
 * Gitlab CI を使っている
@@ -11,6 +15,9 @@ CI のメモ
   - deploy-part1
   - deploy-extended
 * Job は継承関係を設定できる。'extends' で親 Job を指定する
+* Runner は３種類ある (詳細は Ci-setup を参照)
+  - packet
+    - E2Eジョブを実行する Runner。
 
 # テンプレート (基底 Job)
 
