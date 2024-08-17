@@ -91,4 +91,21 @@ CI のメモ
 * REMOVE_NODE_CHECK=true の場合、remove-node.yml をテストする
 * RESET_CHECK=true の場合、reset.yml をテストする
 
+# packet
 
+.gitlab-ci/packet.yml
+
+以下の隠し Job がある
+
+* .packet
+  - packet.yml の全 Job の基底Job
+  - .testscases を継承
+  - CI_PLATFORM は当然 packet
+* .packet_pr
+  - PR発行時に実行される基底Job
+  - deploy-part1 stage で実行する
+* .packet_pr_short
+* .packet_pr_manual
+* .packet_pr_extended
+* .packet_periodic
+  - PERIODIC_CI_ENABLED=true の場合にのみ実行される
