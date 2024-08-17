@@ -17,7 +17,10 @@ CI のメモ
 * Job は継承関係を設定できる。'extends' で親 Job を指定する
 * Runner は３種類ある (詳細は Ci-setup を参照)
   - packet
-    - E2Eジョブを実行する Runner。
+    - E2Eジョブ(時間かかるもの)を実行する Runner。Equinix Metal 上の VM で実行される。
+  - Light
+    - 短い Job を実行する。Euinix Metal で Pod 上で実行される
+　　 - Auto scaling runners
 
 # テンプレート (基底 Job)
 
