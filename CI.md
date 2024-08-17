@@ -119,6 +119,14 @@ CI のメモ
 
 各 Job を ansible-playbook で実行する際、上述の通り files/{ジョブ名}.yml の内容が -e で取り込まれる
 
+環境のバリエーションは一番多いように見える。
+
+* OS: ubuntu20, ubuntu22, ubuntu24, almalinux8, debian11, debian12, rockylinux8, rockylinux9, amazon linux 2, opensuse, fedora37, fedora38
+* container runtime: (containerd), crio, docker
+* network plugin: calico, kube-ovn, macvlan, cilium, flannel, ...
+
+もちろん、全部の環境の組み合わせではない
+
 # molecule
 
 TODO
