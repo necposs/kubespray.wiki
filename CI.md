@@ -15,6 +15,7 @@ CI のメモ
   - packet.yml
   - vagrant.yml
   - molecule.yml
+  - テストの主体は packet と terraform のように見える（バリエーションが多い)
 * ステージは以下の４つが定義されている。前の stage の job が全部完了したら次の stage にうつる
   - build: pipeline実行に必要な Docker Container を作る stage
   - test: lint とかいろいろ
