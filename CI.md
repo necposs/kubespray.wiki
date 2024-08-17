@@ -20,7 +20,7 @@ CI のメモ
     - E2Eジョブ(時間かかるもの)を実行する Runner。Equinix Metal 上の VM で実行される。
   - Light
     - 短い Job を実行する。Euinix Metal で Pod 上で実行される
-　　 - Auto scaling runners
+  - Auto scaling runners
 
 # テンプレート (基底 Job)
 
