@@ -27,6 +27,12 @@ CI のメモ
   - .job-moderated を継承
   - tests/scripts にある rebase.sh, testcases_prepare.sh, testcases_run.sh, testcases_cleanup.sh を実行する
 
+# 共通 Job
+
+* ci-not-authorized
+  - CI が許可されてるかどうかを最初に確認する Job。build フェーズで実行される
+  - PRラベルに必要なものがついているか(ok-to-test/lgtm/approved)、または schedule/trigger かどうか、master ブランチかどうか、などをチェックする
+
 # build フェーズ
 
 .gitlab-ci/build.yml
@@ -42,11 +48,6 @@ CI のメモ
     - pip で必要なパッケージをインストール
     - Vagrant をインストールする
 
-# 共通 Job
-
-* ci-not-authorized
-  - CI が許可されてるかどうかを最初に確認する Job。build フェーズで実行される
-  - PRラベルに必要なものがついているか(ok-to-test/lgtm/approved)、または schedule/trigger かどうか、master ブランチかどうか、などをチェックする
 
 
 
