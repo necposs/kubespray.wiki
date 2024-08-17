@@ -6,8 +6,8 @@ CI のメモ
 * .gitlab-ci.yml が起点
   - ここから .gitlab-ci/ にある yml ファイルを include している
 * ステージは以下の４つが定義されている。前の stage の job が全部完了したら次の stage にうつる
-  - build
-  - test
+  - build: pipeline実行に必要な Docker Container を作る stage
+  - test: lint とかいろいろ
   - deploy-part1
   - deploy-extended
 * Job は継承関係を設定できる。'extends' で親 Job を指定する
