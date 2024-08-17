@@ -137,4 +137,12 @@ Vagrant を使う。バリエーションは少ない。Ubuntu20 と fedora37 �
 
 # molecule
 
-TODO
+Molecule は Ansible Role のテストツール
+コンテナランタイム周りをテストしている
+
+* no_container_engine
+* docker
+* containerd
+* cri-o
+* gvisor
+* youki
