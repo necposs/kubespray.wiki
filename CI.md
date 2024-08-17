@@ -127,14 +127,14 @@ CI のメモ
 
 もちろん、全部の環境の組み合わせではない
 
-# molecule
-
-TODO
-
 # terraform
 
 TODO
 
 # vagrant
+
+Vagrant を使う。バリエーションは少ない。Ubuntu20 と fedora37 だけ。
+
+# molecule
 
 TODO
