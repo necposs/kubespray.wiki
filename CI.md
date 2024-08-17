@@ -10,4 +10,12 @@ CI のメモ
   - test
   - deploy-part1
   - deploy-extended
+* Job は継承関係を設定できる。'extends' で親 Job を指定する
+
+# 基底 Job
+
+* .job
+  - 一番親？っぽい Job
+  - コンテナを使う。コンテナイメージは $CI_REGISTRY_IMAGE/pipeline:${CI_PIPELINE_ID}-${CI_COMMIT_SHORT_SHA}
+
 
