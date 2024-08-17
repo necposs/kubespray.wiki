@@ -66,6 +66,7 @@ CI のメモ
 
 * create-packet
   - Ansible で tests/cloud_playbooks/create-packet.yml playbook を実行する
+  - このとき、files/{ジョブ名}.yml ファイルの内容が環境変数として取り込まれる (-e オプション)
 * create-tf
   - tests/scripts/create-tf.sh を実行する
 * create-vagrant
