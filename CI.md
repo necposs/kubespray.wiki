@@ -19,16 +19,21 @@ CI のメモ
   - コンテナを使う。コンテナイメージは "$CI_REGISTRY_IMAGE/pipeline:${CI_PIPELINE_ID}-${CI_COMMIT_SHORT_SHA}"
     - このイメージは build.yml の .build-container ジョブで作られる
 
-# 共通 Job
+# build フェーズ
+
+.gitlab-ci/build.yml
 
 * .build-container
-  - PIPELINE_IMAGE をビルドする job。build フェーズで実行される
+  - コンテナをビルドする基底 job。build フェーズで実行される
   - kaniko executor でコンテナをビルドするらしい。
-  - Dockerfile はトップレベルディレクトリにある。
-    - Ubuntu 22.04 がベース
-    - curl とか python3 とか
-    - pip で requirements.txt のパッケージインストール
-    - Kubespray のファイルを全部コンテナにコピーしてぶちこむ
+* pipeline-image
+  - PIPELINE_IMAGE をビルドする　Job
+  - Dockerfile は pipeline.Dockerfile である
+    - Ubuntu jammy がベース
+    - python3, docker-ce などをインストールする
+    - pip で必要なパッケージをインストール
+    - Vagrant をインストールする
+
 
 
 
