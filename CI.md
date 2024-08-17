@@ -17,7 +17,13 @@ CI のメモ
 * .job
   - 一番親？っぽい Job
   - コンテナを使う。コンテナイメージは "$CI_REGISTRY_IMAGE/pipeline:${CI_PIPELINE_ID}-${CI_COMMIT_SHORT_SHA}"
-    - このイメージは build.yml の .build-container ジョブで作られる
+  - このコンテナは build フェーズで作っている
+* .job-moderated
+  - .job を継承。依存関係 (needs) を追加しただけ
+* .testcases
+  - テストケースを実行する Job
+  - .job-moderated を継承
+  - tests/scripts にある rebase.sh, testcases_prepare.sh, testcases_run.sh, testcases_cleanup.sh を実行する
 
 # build フェーズ
 
