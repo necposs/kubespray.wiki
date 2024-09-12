@@ -5,6 +5,12 @@ scripts ディレクトリにある。
 download_hash.sh がメインの模様。
 download_hash.py という Python で書き直されたものもあるが、kubeadm/kubelet/kubectl しかサポートされていない
 
+# 使用方法
+
+Kubespray の root ディレクトリで
+
+    $ ./scripts/download_hash.sh
+
 # download_hash.sh 分析
 
 /roles/kubespray-defaults/defaults/main/checksums.yml を更新するスクリプト
