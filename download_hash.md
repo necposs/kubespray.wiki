@@ -11,7 +11,10 @@ Kubespray の root ディレクトリで
 
     $ ./scripts/download_hash.sh
 
-とするだけ。最新バージョン番号の指定などの事前作業は要らない
+とするだけ。
+Githubサイトなどから自動的に最新バージョンの取得に行くので、事前にバージョン番号指定する必要はない。
+
+checksums.yml 全体が作り直される。つまり、このファイルに記録されている全バイナリ(Kubernetes本体以外も含む)が更新される。
 
 # download_hash.sh 分析
 
