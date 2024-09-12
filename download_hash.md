@@ -11,6 +11,8 @@ Kubespray の root ディレクトリで
 
     $ ./scripts/download_hash.sh
 
+とするだけ。最新バージョン番号の指定などの事前作業は要らない
+
 # download_hash.sh 分析
 
 /roles/kubespray-defaults/defaults/main/checksums.yml を更新するスクリプト
