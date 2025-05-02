@@ -27,6 +27,8 @@ k8s バージョンに対応する各種モジュールバージョンを定義�
 
 この機能は、 .github/workflows/update-patch-versions.yml にある。
 実行時に使われるのは [scripts/component_hash_update](https://github.com/kubernetes-sigs/kubespray/tree/master/scripts/component_hash_update) である。
+
+なお、このスクリプトはパッチバージョンアップデートしかチェックしない。マイナーバージョンアップデートをチェックするなら、あらかじめマイナーバージョンのエントリを '0' で checksums.yml に投入しておく必要がある。
  
 ### 手動更新
 
