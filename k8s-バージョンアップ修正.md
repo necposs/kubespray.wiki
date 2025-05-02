@@ -21,11 +21,15 @@ k8s バージョンに対応する各種モジュールバージョンを定義�
 
 ## チェックサム
 
+### 自動更新
+
 '25/5 現在、チェックサムは Kubespray 側の CI で自動的に追加した PR が発行されるようになったので、チェックサムを手動更新する必要はない。
 
 この機能は、 .github/workflows/update-patch-versions.yml にある。
 実行時に使われるのは [scripts/component_hash_update](https://github.com/kubernetes-sigs/kubespray/tree/master/scripts/component_hash_update) である。
  
+### 手動更新
+
 チェックサムは roles/kubespray-defaults/defaults/main/checksums.yml に記載されている
 
 k8s アップデート時に主にチェックが必要なのは以下である。
