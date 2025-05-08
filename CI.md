@@ -98,6 +98,12 @@ CI のメモ
 * REMOVE_NODE_CHECK=true の場合、remove-node.yml をテストする
 * RESET_CHECK=true の場合、reset.yml をテストする
 
+## アップグレードテスト
+
+UPGRADE_TEST を graceful などにしておくと、アップグレードテストを実行するようになっている。この場合、前バージョンでのデプロイ、最新版でのデプロイを連続実行することになる。
+
+1回目のデプロイは、Git の直近のタグを取り出してそれで実行するようになっている。１つ前のマイナーバージョン、ではないので注意されたし。
+
 # packet
 
 .gitlab-ci/packet.yml
