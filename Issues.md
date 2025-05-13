@@ -16,6 +16,8 @@ ubuntu20-calico-all-in-one-hardning.yml でこれをぶっこめばいいのか�
 
 エラーログ 
 
+うーん、4分たっても control plane が立ち上がってこないらしい。
+
 ```
 TASK [kubernetes/control-plane : Kubeadm | Initialize first control plane node] ***
 task path: /builds/kargo-ci/kubernetes-sigs-kubespray/roles/kubernetes/control-plane/tasks/kubeadm-setup.yml:168
