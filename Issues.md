@@ -17,6 +17,7 @@ ubuntu20-calico-all-in-one-hardning.yml でこれをぶっこめばいいのか�
 エラーログ 
 
 うーん、4分たっても control plane が立ち上がってこないらしい。
+そしてリトライしたときは前の残骸が残ってるから失敗する。うーん、これどうすりゃいいの？
 
 ```
 TASK [kubernetes/control-plane : Kubeadm | Initialize first control plane node] ***
