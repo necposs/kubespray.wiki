@@ -102,3 +102,13 @@ To see the stack trace of this error execute with --v=5 or higher
 MSG:
 non-zero return code
 ```
+
+ローカルで動かしてみて原因がわかった。kube-apiserver が以下のエラーで exit していた。
+
+```
+E0513 10:15:53.465052       1 run.go:72] "command failed" err="unrecognized feature gate: AppArmor"
+```
+
+AppArmor feature gate を削除しないといけない。
+
+
