@@ -112,4 +112,7 @@ E0513 10:15:53.465052       1 run.go:72] "command failed" err="unrecognized feat
 
 AppArmor feature gate を削除しないといけない。
 
+# almalinux9-kube-ovn が失敗する問題
+
+https://github.com/kubernetes-sigs/kubespray/pull/12216
 
