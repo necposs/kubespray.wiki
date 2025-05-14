@@ -3,7 +3,8 @@
 [k8s 1.33 PR](https://github.com/kubernetes-sigs/kubespray/pull/12199) の hardning テストが失敗する
 以下と同様？
 
-https://github.com/kubernetes-sigs/kubespray/issues/11920
+* https://github.com/kubernetes-sigs/kubespray/issues/11920
+* https://github.com/kubernetes-sigs/kubespray/issues/10461
 
 ## 調査
 
