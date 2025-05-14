@@ -1,5 +1,3 @@
-# hardening テストが失敗する問題
-
 [k8s 1.33 PR](https://github.com/kubernetes-sigs/kubespray/pull/12199) の hardning テストが失敗する
 以下と同様？
 
