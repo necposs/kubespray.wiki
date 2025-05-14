@@ -9,7 +9,8 @@
 
 # Issues
 
-* [Issues](https://github.com/tmurakam/kubespray/wiki/Issues)
+* [[Issues]]
+* [[Hardening]]
 
 # Others
 
