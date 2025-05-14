@@ -10,7 +10,8 @@
 # Issues
 
 * [[Issues]]
-* [[Hardening テストが失敗する問題]]
+* [[Hardening テスト失敗]]
+* [[almalinux9-kube-ovn 失敗]]
 
 # Others
 
