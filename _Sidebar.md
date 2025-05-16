@@ -1,5 +1,6 @@
 # Releasing
 
+* [[update-hashes]]
 * [[download_hash]]
 * [[k8s バージョンアップ修正]]
 
