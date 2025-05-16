@@ -1,4 +1,6 @@
 # Kubespray 標準 download_hash スクリプト
+ 
+注意!: このスクリプトは削除された。`update-hashes` に置換されている。
 
 scripts ディレクトリにある。
 
