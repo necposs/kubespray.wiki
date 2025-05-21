@@ -152,3 +152,5 @@ Molecule は Ansible Role のテストツール
 * cri-o
 * gvisor
 * youki
+
+起動は .gitlab-ci/molecule.yml 経由で tests/scripts/molecule_run.sh を起動
