@@ -40,7 +40,9 @@ crictl run でコンテナを実行しようとしたときにエラーになっ
 うーん、これは cri-o のログみないとわからんなぁ。。。molecule テストローカルでは動かせないっぽいし。
 
 普通の cri-o でのデプロイは成功しているので意味不明。molecule だけ失敗するのはなぜだ？
-あ、cri-o デプロイテスト (almalinux9-crio.yml) みると、ランタイム crun になってなくない？いや、cri-o に crun 含まれてるかぁ。
+
+あ、cri-o デプロイテスト (almalinux9-crio.yml) みると、ランタイム crun になってなくない？いや、cri-o に crun 含まれてるか。
+runc_enabled は true にしなくていいのかな？
 
 再現手順を考えてみる:
 
