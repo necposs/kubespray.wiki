@@ -68,5 +68,7 @@ cri-o のバージョンによって、デプロイ成功失敗が分かれる�
 以下参照
 https://github.com/kubernetes-sigs/kubespray/pull/12233#issuecomment-2896934624
 
+Slack の #crio チャンネルで。
+
 * Ubuntu 20.04 でだけ起きるらしい
 * たぶん crun level の問題?
