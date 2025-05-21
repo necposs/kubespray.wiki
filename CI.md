@@ -153,6 +153,8 @@ Molecule は Ansible Role のテストツール
 * gvisor
 * youki
 
+テストは各 role 毎にある。
+
 .gitlab-ci/molecule.yml 経由で tests/scripts/molecule_run.sh を起動する形になっている
 (ローカルで動かすのはできなさそうな感じ？)
 
