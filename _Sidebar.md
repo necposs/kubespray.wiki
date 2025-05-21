@@ -12,6 +12,7 @@
 
 * [[Hardening テスト失敗]]
 * [[almalinux9-kube-ovn 失敗]]
+* [[molecule cri-oテスト失敗]]
 
 # Others
 
