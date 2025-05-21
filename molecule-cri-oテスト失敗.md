@@ -36,3 +36,11 @@ crictl run でコンテナを実行しようとしたときにエラーになっ
 `code = Unknown desc = container create failed: cannot resolve `null` under rootfs: No such file or directory`
 
 ランタイムは cri-o / crun である。
+
+うーん、これは cri-o のログみないとわからんなぁ。。。molecule テストローカルでは動かせないっぽいし。
+
+再現手順を考えてみる:
+
+* cri-o/crun を使うように var を設定する
+* 必要な playbook を実行しておく
+* 上記処理をやってみてログを見る
