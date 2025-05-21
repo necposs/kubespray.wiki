@@ -166,4 +166,9 @@ Molecule では、role の `molecule/default` ディレクトリにある以下�
 .gitlab-ci/molecule.yml 経由で tests/scripts/molecule_run.sh を起動する形になっている
 (ローカルで動かすのはできなさそうな感じ？)
 
+## testinfra
+
+上記 molecule テストから使っている
+`tests/test_default.py` を実行したりするためのもの
+
 
