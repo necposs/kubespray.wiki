@@ -72,3 +72,8 @@ Slack の #crio チャンネルで。
 
 * Ubuntu 20.04 でだけ起きるらしい
 * たぶん crun level の問題?
+
+crun の該当コード
+https://github.com/containers/crun/blob/b81374d6ca9001e4843f9f8ecebbcb99939df035/src/libcrun/utils.c#L344
+
+crun で chroot するのだが、そもそも path の値が null になってる。なんでや？
