@@ -62,3 +62,11 @@ cri-o のバージョンによって、デプロイ成功失敗が分かれる�
 * 1.32.3 : OK
 * 1.32.4 : NG
 * 1.33.0 : NG
+
+## 原因
+
+以下参照
+https://github.com/kubernetes-sigs/kubespray/pull/12233#issuecomment-2896934624
+
+* Ubuntu 20.04 でだけ起きるらしい
+* たぶん crun level の問題?
