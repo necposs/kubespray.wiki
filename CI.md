@@ -158,3 +158,5 @@ Molecule は Ansible Role のテストツール
 
     $ ./tests/scripts/molecule_run.sh -i [role]
 
+なんだけど、結局は role ディレクトリにいって `molecule test --all` するだけ
+
