@@ -154,6 +154,11 @@ Molecule は Ansible Role のテストツール
 * youki
 
 テストは各 role 毎にある。
+Molecule では、role の `molecule/default` ディレクトリにある以下の yaml ファイルを読む
+
+* molecule.yml: 環境を用意したり verifier を指定する。verifier には testinfra を使うようにしているようだ。
+* prepare.yml
+* converge.yml
 
 .gitlab-ci/molecule.yml 経由で tests/scripts/molecule_run.sh を起動する形になっている
 (ローカルで動かすのはできなさそうな感じ？)
