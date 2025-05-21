@@ -1,0 +1,31 @@
+# 現象
+
+Kubernetes 1.33 対応
+
+container-engine/cri-o の molecule テストが失敗する
+
+```
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-8.3.5, pluggy-1.6.0
+rootdir: /
+plugins: testinfra-10.2.2
+collected 12 items
+tests/test_default.py ...........F                                       [100%]
+=================================== FAILURES ===================================
+_______________________ test_run_pod[ansible://ubuntu20] _______________________
+host = <testinfra.host.Host ansible://ubuntu20>
+    def test_run_pod(host):
+        runtime = "crun"
+        run_command = "/usr/local/bin/crictl run --with-pull --runtime {} /tmp/container.json /tmp/sandbox.json".format(runtime)
+        with host.sudo():
+            cmd = host.command(run_command)
+>       assert cmd.rc == 0
+E       assert 1 == 0
+E        +  where 1 = CommandResult(backend=<testinfra.backend.ssh.SshBackend object at 0x70537eda9990>, exit_status=1, command=b"sudo /bin/...r: code = Unknown desc = container create failed: cannot resolve `null` under rootfs: No such file or directory\\n"\n').rc
+tests/test_default.py:29: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_default.py::test_run_pod[ansible://ubuntu20] - assert 1 == 0
+ +  where 1 = CommandResult(backend=<testinfra.backend.ssh.SshBackend object at 0x70537eda9990>, exit_status=1, command=b"sudo /bin/...r: code = Unknown desc = container create failed: cannot resolve `null` under rootfs: No such file or directory\\n"\n').rc
+========================= 1 failed, 11 passed in 7.21s =========================
+WARNING  An error occurred during the test sequence action: 'verify'. Cleaning up.
+```
