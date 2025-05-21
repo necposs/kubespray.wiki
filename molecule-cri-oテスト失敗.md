@@ -29,3 +29,10 @@ FAILED tests/test_default.py::test_run_pod[ansible://ubuntu20] - assert 1 == 0
 ========================= 1 failed, 11 passed in 7.21s =========================
 WARNING  An error occurred during the test sequence action: 'verify'. Cleaning up.
 ```
+
+# 解析
+
+crictl run でコンテナを実行しようとしたときにエラーになっている。
+`code = Unknown desc = container create failed: cannot resolve `null` under rootfs: No such file or directory`
+
+ランタイムは cri-o / crun である。
