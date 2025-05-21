@@ -33,11 +33,7 @@ WARNING  An error occurred during the test sequence action: 'verify'. Cleaning u
 # 解析
 
 crictl run でコンテナを実行しようとしたときにエラーになっている。
-`code = Unknown desc = container create failed: cannot resolve `null` under rootfs: No such file or directory`
-
 ランタイムは cri-o / crun である。
-
-うーん、これは cri-o のログみないとわからんなぁ。。。molecule テストローカルでは動かせないっぽいし。
 
 普通の cri-o でのデプロイは成功しているので意味不明 → と思ったがデプロイ失敗しとるわ
 
@@ -51,6 +47,11 @@ runc_enabled は true にしなくていいのかな？
 * 上記処理をやってみてログを見る
 
 ## 状況
+
+journalctl -u crio で見ると以下のエラー
+```
+container create failed: cannot resolve `null` under rootfs: No such file or directory`
+```
 
 cri-o のバージョンによって、デプロイ成功失敗が分かれる。
 1.32.4 でも NG になるのでなんか変
