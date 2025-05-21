@@ -154,3 +154,7 @@ Molecule は Ansible Role のテストツール
 * youki
 
 起動は .gitlab-ci/molecule.yml 経由で tests/scripts/molecule_run.sh を起動
+特定の role を実行したい場合は
+
+    $ ./tests/scripts/molecule_run.sh -i [role]
+
