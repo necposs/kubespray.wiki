@@ -12,7 +12,8 @@ CI のメモ
   - build.yml
   - lint.yml
   - terraform.yml
-  - packet.yml
+  - ~~packet.yml~~ ⇒ kubevirt に変わった
+  - kubevirt.yml
   - vagrant.yml
   - molecule.yml
   - テストの主体は packet である（バリエーションが多い)
