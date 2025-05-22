@@ -105,7 +105,30 @@ UPGRADE_TEST を graceful などにしておくと、アップグレードテス
 
 1回目のデプロイは、Git の直近のタグを取り出してそれで実行するようになっている。１つ前のマイナーバージョン、ではないので注意されたし。
 
+# kubevert
+
+.gitlab-ci/kubevert.yml
+
+隠し Job として .kubevirt がある
+
+* これは tests/files/{testcase}.yml を -e オプションに指定して、tests/cloud_playbooks/create-kubevirt.yml playbook を実行するというもの
+* デプロイ後に ./tests/scripts/testcases_run.sh を実行する
+
+実行ジョブは以下のものがある。いずれも上記 .kubevirt job を継承する
+重要なのは parallel.matrix.TESTCASE で指定している testcase である。これが上記 tests/files/{testcase}.yml を読み込むところに対応する。
+
+* pr
+* ubuntu20-calico-all-in-one
+* pr_full
+* manual
+* pr_extended
+* periodic
+
+今気づいたんだけど、ubuntu2x-crio ないじゃん。。。
+
 # packet
+
+packet テストはなくなった。kubevert のほうを参照
 
 .gitlab-ci/packet.yml
 
