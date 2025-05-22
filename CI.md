@@ -69,6 +69,7 @@ CI のメモ
 # Testcases
 
 実行は tests/scripts/testcases_run.sh がメイン処理である。
+こいつを起動するのは例えば後述の kubevirt とか
 
 最初に CI platform の生成を行う。これは make で行う。Makefile は tests/Makefile にある
 
@@ -112,7 +113,7 @@ UPGRADE_TEST を graceful などにしておくと、アップグレードテス
 隠し Job として .kubevirt がある
 
 * これは tests/files/{testcase}.yml を -e オプションに指定して、tests/cloud_playbooks/create-kubevirt.yml playbook を実行するというもの
-* デプロイ後に ./tests/scripts/testcases_run.sh を実行する
+* デプロイ後に ./tests/scripts/testcases_run.sh を実行する(上述のもの)
 
 実行ジョブは以下のものがある。いずれも上記 .kubevirt job を継承する
 重要なのは parallel.matrix.TESTCASE で指定している testcase である。これが上記 tests/files/{testcase}.yml を読み込むところに対応する。
