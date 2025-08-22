@@ -5,9 +5,9 @@
 
 ## Kubespray におけるバージョン決定の仕組み
 
-Kubernetes バージョンは kube_version 変数で決定するようになっている。
+Kubernetes バージョンは `kube_version` 変数で決定するようになっている。
 
-kube_version が inventory などで明示的に指定されていない場合は、kubelet の checksum 配列の先頭に記載されているバージョンが自動的に選択される。
+`kube_version` が inventory などで明示的に指定されていない場合は、kubelet の kubelet_checksums 配列の先頭に記載されているバージョンが自動的に選択される。
 この配列は [checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) で定義されている。
 
 ## バージョン確認
