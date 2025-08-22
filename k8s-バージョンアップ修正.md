@@ -1,4 +1,7 @@
-1.28 に上げたときの PR はこちら https://github.com/kubernetes-sigs/kubespray/pull/10390
+以前の PR はこちら
+
+* 1.33: https://github.com/kubernetes-sigs/kubespray/pull/12199
+* 1.28: https://github.com/kubernetes-sigs/kubespray/pull/10390
 
 ## バージョン確認
 
