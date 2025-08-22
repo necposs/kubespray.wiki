@@ -10,6 +10,11 @@ Kubernetes バージョンは `kube_version` 変数で決定するようにな�
 `kube_version` が inventory などで明示的に指定されていない場合は、kubelet の kubelet_checksums の 'amd64' 配列の先頭に記載されているバージョンが自動的に選択される。
 この配列は [checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) で定義されている。
 
+## checksums.yml の更新
+
+上述の通り、Kubernetes のマイナーバージョンを上げるには、checksums.yml に新バージョンのエントリを追加する必要がある。
+checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) にある。
+
 ## バージョン確認
 
 roles/kubespray_defaults/defaults/main/download.yml を修正
