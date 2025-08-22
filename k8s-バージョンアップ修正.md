@@ -49,7 +49,7 @@ token は Github の Settings -> Developer Settings (一番下) にある。
 k8s バージョンに対応する各種モジュールバージョンを調べ方。
 
 * etcd, coredns
-  * 対応バージョンは kubeadm で調べられる。事前に kubeadm をインストールしておくこと。
+  * 対応バージョンは kubeadm で調べられる。事前に kubeadm 最新版をインストールしておくこと。kubeadm インストール手順は[ここ](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/)
   *   $ kubeadm config images list
 * crictl
   * k8s と同じマイナバージョンである。Github で確認する。
