@@ -15,6 +15,14 @@ Kubernetes バージョンは `kube_version` 変数で決定するようにな�
 上述の通り、Kubernetes のマイナーバージョンを上げるには、checksums.yml に新バージョンのエントリを追加する必要がある。
 checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) にある。
 
+このファイルは、パッチバージョン更新については CI で自動更新してくれる(自動的に PR が発行される)のだが、マイナーバージョン更新についてはしてくれないので、手動で行う必要がある。
+
+これには [scripts/component_hash_update](https://github.com/kubernetes-sigs/kubespray/tree/master/scripts/component_hash_update) を使う。
+
+なお、このスクリプトはパッチバージョンアップデートしか自動的にチェックしてくれないので、マイナーバージョンアップデートをチェックするなら、あらかじめマイナーバージョンのエントリを '0' で checksums.yml に投入しておく必要がある。
+
+ちなみに、CI でのパッチバージョン更新機能は .github/workflows/update-patch-versions.yml に実装されている。
+
 ## バージョン確認
 
 roles/kubespray_defaults/defaults/main/download.yml を修正
