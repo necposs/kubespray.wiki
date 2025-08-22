@@ -52,9 +52,9 @@ k8s バージョンに対応する各種モジュールバージョンを調べ�
   * 対応バージョンは kubeadm で調べられる。事前に kubeadm をインストールしておくこと。
   *   $ kubeadm config images list
 * crictl
-  * k8s と同じバージョンのはず
+  * k8s と同じマイナバージョンである。Github で確認する。
 * crio
-  * k8s と同じバージョンである
+  * k8s と同じマイナバージョンである。Github で確認する。
 * snapshot_controller
   * https://kubernetes-csi.github.io/docs/snapshot-controller.html を見る
   * 最新版コンテナイメージ名変わってる。。。
