@@ -10,7 +10,22 @@ Kubernetes バージョンは `kube_version` 変数で決定するようにな�
 `kube_version` が inventory などで明示的に指定されていない場合は、kubelet の kubelet_checksums の 'amd64' 配列の先頭に記載されているバージョンが自動的に選択される。
 この配列は [checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) で定義されている。
 
-## checksums.yml の更新
+## 手順1) 各種モジュールのバージョン確認
+
+k8s バージョンに対応する各種モジュールバージョンを調べておく必要がある。
+
+* etcd, coredns
+  * 対応バージョンは kubeadm で調べられる。事前に kubeadm 最新版をインストールしておくこと。kubeadm インストール手順は[ここ](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/)
+  *   $ kubeadm config images list
+* crictl
+  * k8s と同じマイナバージョンである。Github で確認する。
+* crio
+  * k8s と同じマイナバージョンである。Github で確認する。
+* snapshot_controller
+  * https://kubernetes-csi.github.io/docs/snapshot-controller.html を見る
+  * 最新版コンテナイメージ名変わってる。。。
+
+## 手順2) checksums.yml の更新
 
 上述の通り、Kubernetes のマイナーバージョンを上げるには、checksums.yml に新バージョンのエントリを追加する必要がある。
 checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) にある。
@@ -31,7 +46,7 @@ checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https:/
 なお、Kubespray は最新3マイナバージョンサポートポリシーなので、Kubernetes の3マイナバージョン前のエントリは手動で削除する必要がある。
 
 また、etcd, cni なども別途必要になる可能性がある。
-なお、kubelet, kubectl, kubeadm については単に kubernetes のバージョンに合わせるだけだが、その他のコンポーネントについては個別に必要なバージョンを調べる必要がある。詳細は次節参照。
+なお、kubelet, kubectl, kubeadm については単に kubernetes のバージョンに合わせるだけだが、その他のコンポーネントについては上述した手順で調べておくこと。
 
 ちなみに、CI でのパッチバージョン更新機能は .github/workflows/update-patch-versions.yml に実装されている。
 
@@ -44,22 +59,7 @@ token は Github の Settings -> Developer Settings (一番下) にある。
 
 あとは単純に `update-hashes` コマンドを実行すれば checksums.yml ファイルが更新される。
 
-## バージョン確認方法
-
-k8s バージョンに対応する各種モジュールバージョンを調べ方。
-
-* etcd, coredns
-  * 対応バージョンは kubeadm で調べられる。事前に kubeadm 最新版をインストールしておくこと。kubeadm インストール手順は[ここ](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/)
-  *   $ kubeadm config images list
-* crictl
-  * k8s と同じマイナバージョンである。Github で確認する。
-* crio
-  * k8s と同じマイナバージョンである。Github で確認する。
-* snapshot_controller
-  * https://kubernetes-csi.github.io/docs/snapshot-controller.html を見る
-  * 最新版コンテナイメージ名変わってる。。。
-
-## download.yaml の修正
+## 手順3) download.yaml の修正
 
 roles/kubespray_defaults/defaults/main/download.yml を一部手動で修正する必要がある。
 
