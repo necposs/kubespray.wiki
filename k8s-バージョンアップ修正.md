@@ -42,9 +42,9 @@ token は Github の Settings -> Developer Settings (一番下) にある。
 
 あとは単純に `update-hashes` コマンドを実行すれば checksums.yml ファイルが更新される。
 
-## バージョン確認
+## バージョン確認方法
 
-k8s バージョンに対応する各種モジュールバージョンを調べる。
+k8s バージョンに対応する各種モジュールバージョンを調べ方。
 
 * etcd
   * 対応バージョンは kubeadm で調べられる
