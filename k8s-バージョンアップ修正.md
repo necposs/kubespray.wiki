@@ -2,7 +2,7 @@
 
 ## バージョン確認
 
-roles/kubespray-defaults/defaults/main/download.yml を修正
+roles/kubespray_defaults/defaults/main/download.yml を修正
 
 k8s バージョンに対応する各種モジュールバージョンを定義する。
 
