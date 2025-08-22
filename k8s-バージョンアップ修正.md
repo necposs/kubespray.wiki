@@ -3,6 +3,8 @@
 * 1.33: https://github.com/kubernetes-sigs/kubespray/pull/12199
 * 1.28: https://github.com/kubernetes-sigs/kubespray/pull/10390
 
+## Kubespray におけるバージョン決定の仕組み
+
 ## バージョン確認
 
 roles/kubespray_defaults/defaults/main/download.yml を修正
