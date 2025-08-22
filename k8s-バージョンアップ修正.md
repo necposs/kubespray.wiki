@@ -47,7 +47,7 @@ token は Github の Settings -> Developer Settings (一番下) にある。
 k8s バージョンに対応する各種モジュールバージョンを調べ方。
 
 * etcd
-  * 対応バージョンは kubeadm で調べられる
+  * 対応バージョンは kubeadm で調べられる。事前に kubeadm をインストールしておくこと。
   *   $ kubeadm config images list
 * crictl
   * k8s と同じバージョンのはず
@@ -57,6 +57,14 @@ k8s バージョンに対応する各種モジュールバージョンを調べ�
   * https://kubernetes-csi.github.io/docs/snapshot-controller.html を見る
   * 最新版コンテナイメージ名変わってる。。。
 
-roles/kubespray_defaults/defaults/main/download.yml を修正
+## download.yaml の修正
+
+roles/kubespray_defaults/defaults/main/download.yml を一部手動で修正する必要がある。
+
+具体的には、以下２つについて新しくエントリを追加する必要がある。
+
+* coredns_supported_versions
+* snapshot_controller_supported_versions
+
 
 
