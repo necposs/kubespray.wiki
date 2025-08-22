@@ -33,9 +33,16 @@ checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https:/
 
 ちなみに、CI でのパッチバージョン更新機能は .github/workflows/update-patch-versions.yml に実装されている。
 
+## component_hash_update の使い方
+
+Python3 が必要。`pip install scripts/component_hash_update` を実行してインストールする。
+
+環境変数 API_KEY に Github token を入れておく必要がある。
+token は Github の Settings -> Developer Settings (一番下) にある。
+
+あとは単純に `update-hashes` コマンドを実行すれば checksums.yml ファイルが更新される。
+
 ## バージョン確認
-
-
 
 k8s バージョンに対応する各種モジュールバージョンを調べる。
 
