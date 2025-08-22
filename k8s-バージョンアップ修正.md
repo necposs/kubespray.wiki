@@ -28,6 +28,8 @@ checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https:/
 * kubectl_checksums
 * kubeadm_checksums
 
+なお、Kubespray は最新3マイナバージョンサポートポリシーなので、Kubernetes の3マイナバージョン前のエントリは手動で削除する必要がある。
+
 また、etcd, cni なども別途必要になる可能性がある。
 なお、kubelet, kubectl, kubeadm については単に kubernetes のバージョンに合わせるだけだが、その他のコンポーネントについては個別に必要なバージョンを調べる必要がある。詳細は次節参照。
 
@@ -61,7 +63,7 @@ k8s バージョンに対応する各種モジュールバージョンを調べ�
 
 roles/kubespray_defaults/defaults/main/download.yml を一部手動で修正する必要がある。
 
-具体的には、以下２つについて新しくエントリを追加する必要がある。
+具体的には、以下２つについて新しくエントリを追加する必要がある。3バージョンサポートポリシーのため、ここから外れるバージョンは削除すること。
 
 * coredns_supported_versions
 * snapshot_controller_supported_versions
