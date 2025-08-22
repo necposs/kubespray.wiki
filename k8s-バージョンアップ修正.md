@@ -48,7 +48,7 @@ token は Github の Settings -> Developer Settings (一番下) にある。
 
 k8s バージョンに対応する各種モジュールバージョンを調べ方。
 
-* etcd
+* etcd, coredns
   * 対応バージョンは kubeadm で調べられる。事前に kubeadm をインストールしておくこと。
   *   $ kubeadm config images list
 * crictl
