@@ -14,12 +14,13 @@ Kubernetes バージョンは `kube_version` 変数で決定するようにな�
 
 上述の通り、Kubernetes のマイナーバージョンを上げるには、checksums.yml に新バージョンのエントリを追加する必要がある。
 checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) にある。
+本ファイルには、各種コンポーネントのバージョンとそのバイナリの sha256 ハッシュが記載されている。
 
-このファイルは、パッチバージョン更新については CI で自動更新してくれる(自動的に PR が発行される)のだが、マイナーバージョン更新についてはしてくれないので、手動で行う必要がある。
+このファイルは、パッチバージョン更新については CI で自動更新してくれる(自動的に PR が発行される)のだが、マイナーバージョン更新についてはしてくれないので、手動で更新をかける必要がある。
 
-これには [scripts/component_hash_update](https://github.com/kubernetes-sigs/kubespray/tree/master/scripts/component_hash_update) を使う。
+更新には [scripts/component_hash_update](https://github.com/kubernetes-sigs/kubespray/tree/master/scripts/component_hash_update) を使う。このスクリプトは、各種コンポーネントの sha256 ハッシュを自動的に Internet から取得して YAML ファイルを更新してくれる。
 
-このスクリプトはパッチバージョンアップデートしか自動的にチェックしてくれないので、マイナーバージョンアップデートをチェックするなら、あらかじめマイナーバージョンのエントリをチェックサム値 '0' で checksums.yml に投入しておく必要がある。具体的には以下のコンポーネントについて追加が必要。
+ただし、このスクリプトはパッチバージョンアップデートしか自動的にチェックしてくれないので、マイナーバージョンアップデートをチェックするなら、あらかじめマイナーバージョンのエントリをチェックサム値 '0' で checksums.yml に投入しておき、それから実行する必要がある。具体的には以下のコンポーネントについて追加が必要。
 
 * crictl_checksums
 * crio_archive_checksums
