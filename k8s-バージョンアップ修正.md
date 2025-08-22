@@ -24,6 +24,8 @@ k8s バージョンに対応する各種モジュールバージョンを調べ�
 * snapshot_controller
   * https://kubernetes-csi.github.io/docs/snapshot-controller.html を見る
   * 最新版コンテナイメージ名変わってる。。。
+* CNI plugin
+  * https://github.com/containernetworking/plugins/releases
 
 ## 手順2) checksums.yml の更新
 
