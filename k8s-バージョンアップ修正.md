@@ -42,6 +42,7 @@ checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https:/
 * kubelet_checksums
 * kubectl_checksums
 * kubeadm_checksums
+* etcd_binary_checksums
 
 なお、Kubespray は最新3マイナバージョンサポートポリシーなので、Kubernetes の3マイナバージョン前のエントリは手動で削除する必要がある。
 
