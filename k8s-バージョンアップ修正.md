@@ -19,7 +19,15 @@ checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https:/
 
 これには [scripts/component_hash_update](https://github.com/kubernetes-sigs/kubespray/tree/master/scripts/component_hash_update) を使う。
 
-なお、このスクリプトはパッチバージョンアップデートしか自動的にチェックしてくれないので、マイナーバージョンアップデートをチェックするなら、あらかじめマイナーバージョンのエントリを '0' で checksums.yml に投入しておく必要がある。
+このスクリプトはパッチバージョンアップデートしか自動的にチェックしてくれないので、マイナーバージョンアップデートをチェックするなら、あらかじめマイナーバージョンのエントリをチェックサム値 '0' で checksums.yml に投入しておく必要がある。具体的には以下のコンポーネントについて追加が必要。
+
+* crictl_checksums
+* crio_archive_checksums
+* kubelet_checksums
+* kubectl_checksums
+* kubeadm_checksums
+
+また、etcd, cni なども別途必要になる可能性がある。
 
 ちなみに、CI でのパッチバージョン更新機能は .github/workflows/update-patch-versions.yml に実装されている。
 
