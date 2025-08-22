@@ -46,7 +46,7 @@ checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https:/
 
 なお、Kubespray は最新3マイナバージョンサポートポリシーなので、Kubernetes の3マイナバージョン前のエントリは手動で削除する必要がある。
 
-また、etcd, cni なども別途必要になる可能性がある。
+また、cni なども別途必要になる可能性がある。
 なお、kubelet, kubectl, kubeadm については単に kubernetes のバージョンに合わせるだけだが、その他のコンポーネントについては上述した手順で調べておくこと。
 
 ちなみに、CI でのパッチバージョン更新機能は .github/workflows/update-patch-versions.yml に実装されている。
