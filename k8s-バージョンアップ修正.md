@@ -62,14 +62,18 @@ token は Github の Settings -> Developer Settings (一番下) にある。
 
 あとは単純に `update-hashes` コマンドを実行すれば checksums.yml ファイルが更新される。
 
-## 手順3) download.yaml の修正
+## 手順3) Supported versions の修正
 
-roles/kubespray_defaults/defaults/main/download.yml を一部手動で修正する必要がある。
+yaml ファイルを一部手動で修正する必要がある。
 
-具体的には、以下２つについて新しくエントリを追加する必要がある。3バージョンサポートポリシーのため、ここから外れるバージョンは削除すること。
+具体的には、以下について新しくエントリを追加する必要がある。3バージョンサポートポリシーのため、ここから外れるバージョンは削除すること。
 
-* coredns_supported_versions
-* snapshot_controller_supported_versions
+* roles/kubespray_defaults/defaults/main/download.yml
+  - coredns_supported_versions
+  - snapshot_controller_supported_versions
+* roles/kubespray_defaults/vars/main/main.yml
+  - pod_infra_supported_versions
+  - etcd_supported_versions
 
 
 
