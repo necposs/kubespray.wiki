@@ -72,7 +72,7 @@ yaml ファイルを一部手動で修正する必要がある。
   - coredns_supported_versions
   - snapshot_controller_supported_versions
 * roles/kubespray_defaults/vars/main/main.yml
-  - pod_infra_supported_versions
+  - pod_infra_supported_versions (pause イメージのバージョン)
   - etcd_supported_versions
 
 
