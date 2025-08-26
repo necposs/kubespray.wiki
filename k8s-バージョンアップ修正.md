@@ -75,5 +75,9 @@ yaml ファイルを一部手動で修正する必要がある。
   - pod_infra_supported_versions (pause イメージのバージョン)
   - etcd_supported_versions
 
+## 手順4) pre-commit チェック
+
+pre-commit を使って事前チェックを行う。詳細は [CONTRIBUTING.md](https://github.com/kubernetes-sigs/kubespray/blob/master/CONTRIBUTING.md)
+
 
 
