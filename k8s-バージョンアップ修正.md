@@ -14,7 +14,7 @@ Kubernetes バージョンは `kube_version` 変数で決定するようにな�
 
 k8s バージョンに対応する各種モジュールバージョンを調べておく必要がある。
 
-* etcd, coredns
+* etcd, coredns, pause
   * 対応バージョンは kubeadm で調べられる。事前に kubeadm 最新版をインストールしておくこと。kubeadm インストール手順は[ここ](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/)
   *   $ kubeadm config images list
 * crictl
