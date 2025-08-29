@@ -1,8 +1,8 @@
 # Releasing
 
+* [[k8s バージョンアップ対応方法]]
 * [[update-hashes]]
 * (deprecated) [[download_hash]]
-* [[k8s バージョンアップ修正]]
 
 # Tests
 
