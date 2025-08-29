@@ -4,6 +4,10 @@
 * [[update-hashes]]
 * (deprecated) [[download_hash]]
 
+# Updating Kubernetes
+
+* [[Kubernetes 1.34]]
+
 # Tests
 
 * [[CI]]
