@@ -1,3 +1,7 @@
+# Preparation
+
+* [[環境準備]]
+
 # Releasing
 
 * [[k8s バージョンアップ対応方法]]
