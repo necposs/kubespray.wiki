@@ -2,8 +2,9 @@
 
 * [[環境準備]]
 
-# Releasing
+# Contribution
 
+* [[Contribution]]
 * [[k8s バージョンアップ対応方法]]
 * [[update-hashes]]
 * (deprecated) [[download_hash]]
