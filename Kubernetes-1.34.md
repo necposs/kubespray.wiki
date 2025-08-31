@@ -18,6 +18,7 @@ registry.k8s.io/etcd:3.6.4-0
   - https://github.com/cri-o/cri-o/milestone/30
 * crictl 1.34.x は出ているので OK
 * cni plugin のバージョンが現状 1.4.1 と古い。1.7.1 に上げたほうがよいか？
+* calico も 3.29 で古い。3.30 に上げたほうがよさそう。
 
 ## 課題
 
