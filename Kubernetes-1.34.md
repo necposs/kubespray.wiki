@@ -18,7 +18,6 @@ registry.k8s.io/etcd:3.6.4-0
 
 ## 課題
 
-etcd が 3.6 に上がったが、ここで 'etcdctl backup' が削除されてしまった (v2 API 指定しても)
-エラーが出るタスクは skip する必要がある。
-
+* etcd が 3.6 に上がったが、ここで 'etcdctl backup' が削除されてしまった (v2 API 指定しても)。エラーが出るタスクは skip する必要がある。
+* install は成功するが、calico が crash して pod が ready にならない。
 
