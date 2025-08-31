@@ -19,7 +19,7 @@ registry.k8s.io/etcd:3.6.4-0
 * crictl 1.34.x は出ているので OK
 * cni plugin のバージョンが現状 1.4.1 と古い。1.7.1 に上げたほうがよいか？
 * calico も 3.29 で古い。3.30 に上げたほうがよさそう。
-  - Calieo enterprise edition を見ると、3.29 はk8s 1.32 までのサポート。3.30 で 1.33 までのサポートになっているようだ。
+  - Calieo enterprise edition の場合、[System requirements](https://docs.tigera.io/calico/3.29/getting-started/kubernetes/requirements) を見ると、3.29 はk8s 1.32 までのサポート。3.30 で 1.33 までのサポートになっているようだ。
 
 ## 課題
 
