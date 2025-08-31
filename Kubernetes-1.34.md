@@ -22,5 +22,5 @@ registry.k8s.io/etcd:3.6.4-0
 ## 課題
 
 * etcd が 3.6 に上がったが、ここで 'etcdctl backup' が削除されてしまった (v2 API 指定しても)。エラーが出るタスクは skip する必要がある。
-* install は成功するが、calico が crash して pod が ready にならない。
+* cri-o 1.33 の場合、install は成功するが、calico が crash して pod が ready にならない。1.34 を待たないといけなさそう？
 
