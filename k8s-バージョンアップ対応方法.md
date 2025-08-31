@@ -58,7 +58,7 @@ checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https:/
 Python3 が必要。`pip install scripts/component_hash_update` を実行してインストールする。
 
 環境変数 API_KEY に Github token を入れておく必要がある。
-token は Github の Settings -> Developer Settings (一番下) にある。
+token は [ここ](https://github.com/settings/personal-access-tokens) (Github の Settings -> Developer Settings (一番下)) で作る。
 
 あとは単純に `update-hashes` コマンドを実行すれば checksums.yml ファイルが更新される。
 
