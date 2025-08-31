@@ -14,7 +14,9 @@ registry.k8s.io/etcd:3.6.4-0
 ```
 
 * etcd のバージョンが 3.5 から 3.6 に上がった
-* cri-o 1.34.0 はまだ出ていない。crictl は出ている。
+* cri-o 1.34.0 がまだ出ていない
+  - https://github.com/cri-o/cri-o/milestone/30
+* crictl は出ている。
 
 ## 課題
 
