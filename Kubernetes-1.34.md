@@ -12,3 +12,5 @@ registry.k8s.io/coredns/coredns:v1.12.1
 registry.k8s.io/pause:3.10.1
 registry.k8s.io/etcd:3.6.4-0
 ```
+
+* etcd のバージョンが 3.5 から 3.6 に上がった
