@@ -3,7 +3,7 @@
 ## Vagrant
 
 Vagrant のインストール手順はこちら
-https://developer.hashicorp.com/vagrant/docs/installation
+https://developer.hashicorp.com/vagrant/install
 
 ## libvert
 
