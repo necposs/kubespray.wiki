@@ -1,10 +1,16 @@
-# update-hashes スクリプト
+# update-hashes コマンド
 
-ハッシュ計算は update-hashes で行うようになった。
+チェックサム取得は update-hashes コマンドで行うようになった。
 
-インストールは `pip install scripts/component_hash_update` で行う
+Python3 が必要。`pip install scripts/component_hash_update` を実行してインストールする。
+([[環境準備]]の venv 設定は事前に行っておくこと)
 
 環境変数 API_KEY に Github token を入れておく必要がある。
-token は Github の Settings -> Developer Settings (一番下) 
+token は [ここ](https://github.com/settings/personal-access-tokens) (Github の Settings -> Developer Settings (一番下)) で作る。
 
-実行は `update-hashes`.
+あとは以下のように Kubespray の root ディレクトリで、単に `update-hashes` コマンドを実行すれば checksums.yml ファイルが更新される。
+```
+$ export API_KEY={Github token}
+$ cd {kubespray の root ディレクトリ}
+$ update-hashes
+```
