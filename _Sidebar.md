@@ -9,7 +9,7 @@
 * [[update-hashes]]
 * (deprecated) [[download_hash]]
 
-# Updating Kubernetes
+## Updating Kubernetes
 
 * [[Kubernetes 1.34]]
 
