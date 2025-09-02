@@ -1,5 +1,12 @@
 # Vagrant + libvirt
 
+## Vagrant
+
+Vagrant のインストール手順はこちら
+https://developer.hashicorp.com/vagrant/docs/installation
+
+## libvert
+
 Ubuntu 24.04 の場合
 
 必要なパッケージを入れておく
