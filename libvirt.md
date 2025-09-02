@@ -4,7 +4,7 @@ Ubuntu 24.04 の場合
 
 必要なパッケージを入れておく
 
-    $ sudo apt install libvirt-dev
+    $ sudo apt install libvirt-dev libvirt-daemon-system libvirt-clients qemu-kvm
 
 Vagrant に libvert plugin を入れる
 
