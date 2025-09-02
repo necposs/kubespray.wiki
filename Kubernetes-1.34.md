@@ -23,6 +23,7 @@ registry.k8s.io/etcd:3.6.4-0
   - OSS版は記載がないが。合わせといたほうがよさそう。
   - → 3.30 を試したが、calico-node が Ready にならない。アップデートは別途かな。。。
   - [#12444 Add calico v3.30 support](https://github.com/kubernetes-sigs/kubespray/issues/12444) Issue が立ってるのでそちらにまかせておく
+  - → Update 完了
 
 ## 課題
 
