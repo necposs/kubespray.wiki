@@ -61,7 +61,13 @@ Python3 が必要。`pip install scripts/component_hash_update` を実行して�
 環境変数 API_KEY に Github token を入れておく必要がある。
 token は [ここ](https://github.com/settings/personal-access-tokens) (Github の Settings -> Developer Settings (一番下)) で作る。
 
-あとは単純に `update-hashes` コマンドを実行すれば checksums.yml ファイルが更新される。
+あとは Kubespray の root ディレクトリで、単に `update-hashes` コマンドを実行すれば checksums.yml ファイルが更新される。
+
+```
+$ export API_KEY={Github token}
+$ cd {kubespray の root ディレクトリ}
+$ update-hashes
+```
 
 ## 手順3) Supported versions の修正
 
