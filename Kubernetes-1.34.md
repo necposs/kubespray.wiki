@@ -32,5 +32,6 @@ registry.k8s.io/etcd:3.6.4-0
 * etcd が 3.6 に上がったが、ここで 'etcdctl backup' が削除されてしまった (v2 API 指定しても)。エラーが出るタスクは skip する必要がある (etcd が 3.6.0 未満の場合のみ実施)
   - [backup.yml](https://github.com/kubernetes-sigs/kubespray/blob/c03c68e8c7891414375131e480dbc6cd4ed9d440/roles/etcd/handlers/backup.yml#L33)
 * cri-o を使う場合
-  - cri-o 1.33 の場合、install は成功するが、calico が crash して pod が ready にならない。1.34 を待たないといけなさそう？
-  - なお cri-o を使う場合は、インベントリの `inventory/mycluster/group_vars/k8s-cluster.yml` の container_manager に crio を指定すればよい
+  - cri-o を使う場合は、インベントリの `inventory/mycluster/group_vars/k8s-cluster.yml` の container_manager に crio を指定すればよい
+  - ~~cri-o 1.33 の場合、install は成功するが、calico が crash して pod が ready にならない。1.34 を待たないといけなさそう？~~
+    - 今やってみたら crio-o 1.33 でも動いた。たぶん VirtualBox の環境設定がミスってた。
