@@ -21,3 +21,7 @@ Ubuntu 24.04 の場合
 Vagrant に libvert plugin を入れる
 
     $ vagrant plugin install vagrant-libvirt
+
+環境変数 VAGRANT_DEFAULT_PROVIDER を設定すれば、デフォルトで libvirt を使うようにできる。
+
+    $ export VAGRANT_DEFAULT_PROVIDER="libvirt"
