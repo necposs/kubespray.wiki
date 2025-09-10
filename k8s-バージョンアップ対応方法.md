@@ -68,6 +68,9 @@ $ cd {kubespray の root ディレクトリ}
 $ update-hashes
 ```
 
+なお、update-hashes を実行した場合、Kubernetes とは直接関係ない他の hash の update も入ってくることが多い。
+これらは別の PR で対処するべきなので、削除すること
+
 ## 手順3) Supported versions の修正
 
 yaml ファイルを一部手動で修正する必要がある。
