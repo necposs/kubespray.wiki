@@ -83,12 +83,16 @@ yaml ファイルを一部手動で修正する必要がある。
 
 ## 手順4) pre-commit チェック
 
-pre-commit を使って事前チェックを行う。詳細は [CONTRIBUTING.md](https://github.com/kubernetes-sigs/kubespray/blob/master/CONTRIBUTING.md)
+pre-commit を使って事前チェックとファイル修正 (README など)を行う。
 
 ```
 pre-commit run -a
 ```
 
+を実行してチェック・修正を行う。現状、チェックが一部失敗する (ansible-lint あたり)が、これは気にしなくてよい。
+README.md や Dockerfile などの修正が入るので、これも commit する。
+
+pre-commit の詳細は 詳細は [CONTRIBUTING.md](https://github.com/kubernetes-sigs/kubespray/blob/master/CONTRIBUTING.md)
 
 
 
