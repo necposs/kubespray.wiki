@@ -85,5 +85,10 @@ yaml ファイルを一部手動で修正する必要がある。
 
 pre-commit を使って事前チェックを行う。詳細は [CONTRIBUTING.md](https://github.com/kubernetes-sigs/kubespray/blob/master/CONTRIBUTING.md)
 
+```
+pre-commit run -a
+```
+
+
 
 
