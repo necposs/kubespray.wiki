@@ -4,6 +4,8 @@ Kubernetes 1.34 対応で etcd を 3.5 -> 3.6 に上げたところ、netchecker
 
 # エラーログ
 
+etcd cluster に接続できていない。
+
 ```
 vagrant@node1:~$ kubectl logs netchecker-server-5f8579fdc7-9w4r2
 Defaulted container "netchecker-server" out of: netchecker-server, etcd
