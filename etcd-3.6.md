@@ -20,3 +20,13 @@ goroutine 1 [running]:
 main.main()
 	/home/travis/gopath/src/github.com/Mirantis/k8s-netchecker-server/cmd/server.go:59 +0x6d3
 ```
+
+# 原因
+
+netchecker-server の Pod 内で起動している etcd に --enable-v2 オプションがついていたのが原因。
+etcd 3.6 でこのオプションが削除されてしまった。
+
+このオプションを削除すれば etcd は起動するが、netchecker 側が etcd v3 API に対応してないので駄目。
+
+一旦、netchecker で使用する etcd のバージョンを 3.5 に落とすのが早い。
+
