@@ -2,7 +2,7 @@
 
 Kubernetes 1.34 対応で etcd を 3.5 -> 3.6 に上げたところ、netchecker でエラーとなる
 
-# エラーログ
+## エラーログ
 
 etcd cluster に接続できていない。
 
@@ -21,7 +21,7 @@ main.main()
 	/home/travis/gopath/src/github.com/Mirantis/k8s-netchecker-server/cmd/server.go:59 +0x6d3
 ```
 
-# 原因
+## 原因
 
 netchecker-server の Pod 内で起動している etcd に --enable-v2 オプションがついていたのが原因。
 etcd 3.6 でこのオプションが削除されてしまった。
