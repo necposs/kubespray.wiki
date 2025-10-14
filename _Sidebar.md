@@ -20,6 +20,7 @@
 
 # Issues
 
+* [[k8s 1.34 upgrade test失敗]]
 * [[etcd 3.6]]
 * [[Hardening テスト失敗]]
 * [[almalinux9-kube-ovn 失敗]]
