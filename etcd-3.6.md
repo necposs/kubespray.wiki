@@ -34,4 +34,5 @@ etcd 3.6 でこのオプションが削除されてしまった。
 ---
 # Upgrade テストで fail
 
-調査中
+Upgrade で etcd を restart するところで fail している。CIログには journalctl ログがないので判別できない。手元で試すしかない。
+
