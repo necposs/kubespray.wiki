@@ -31,8 +31,4 @@ etcd 3.6 でこのオプションが削除されてしまった。
 一旦、netchecker で使用する etcd のバージョンを 3.5 に落とすのが早い。
 そもそも netchecker 自体が長らく更新止まっているので、別のものに差し替えが必要と思われる。
 
----
-# Upgrade テストで fail
-
-Upgrade で etcd を restart するところで fail している。CIログには journalctl ログがないので判別できない。手元で試すしかない。
 
