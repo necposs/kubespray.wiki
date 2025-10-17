@@ -1,3 +1,7 @@
+# Issue
+
+https://github.com/kubernetes-sigs/kubespray/issues/12629
+
 # netchecker エラー
 
 Kubernetes 1.34 対応で etcd を 3.5 -> 3.6 に上げたところ、netchecker でエラーとなる
