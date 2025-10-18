@@ -1,6 +1,6 @@
 # Kubernetes 1.34 対応
 
-https://github.com/kubernetes-sigs/kubespray/issues/12510
+* [Kubernetes 1.34 Support](https://github.com/kubernetes-sigs/kubespray/issues/12510)
 
 ## 各コンポーネントのバージョン
 
