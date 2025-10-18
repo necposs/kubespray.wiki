@@ -9,10 +9,10 @@
 
 ```
 $ kubeadm config images list
-registry.k8s.io/kube-apiserver:v1.34.0
-registry.k8s.io/kube-controller-manager:v1.34.0
-registry.k8s.io/kube-scheduler:v1.34.0
-registry.k8s.io/kube-proxy:v1.34.0
+registry.k8s.io/kube-apiserver:v1.34.1
+registry.k8s.io/kube-controller-manager:v1.34.1
+registry.k8s.io/kube-scheduler:v1.34.1
+registry.k8s.io/kube-proxy:v1.34.1
 registry.k8s.io/coredns/coredns:v1.12.1
 registry.k8s.io/pause:3.10.1
 registry.k8s.io/etcd:3.6.4-0
