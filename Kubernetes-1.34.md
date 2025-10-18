@@ -1,6 +1,7 @@
 # Kubernetes 1.34 対応
 
 * [Kubernetes 1.34 Support](https://github.com/kubernetes-sigs/kubespray/issues/12510)
+* [Upgrade etcd to 3.6](https://github.com/kubernetes-sigs/kubespray/issues/12629)
 
 ## 各コンポーネントのバージョン
 
