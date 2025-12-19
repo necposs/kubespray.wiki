@@ -16,3 +16,6 @@ registry.k8s.io/etcd:3.6.6-0
 * coredns が 1.12 -> 1.13 にあがった
 * etcd は 3.6系で変わらず
 * pause　は変わらず
+* crictl は 1.35.0 出ている
+* cri-o 1.35 はまだ出てない
+
