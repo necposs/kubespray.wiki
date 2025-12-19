@@ -14,3 +14,16 @@ $ export API_KEY={Github token}
 $ cd {kubespray の root ディレクトリ}
 $ update-hashes
 ```
+
+## 502 や 504 エラーになる場合
+
+チェックサムのファイルが最近多くなりすぎたため、たんに update-hashes を実行するとエラーになる。
+
+更新したいエントリだけ、コマンドラインで指定すればよい。例えば
+
+```
+$ update-hashes kubeadm,kubectl,kubelet
+```
+
+である。使えるパラメータの種類は、`update-hashes -h` で確認できる。
+
