@@ -106,6 +106,15 @@ UPGRADE_TEST を graceful などにしておくと、アップグレードテス
 
 1回目のデプロイは、Git の直近のタグを取り出してそれで実行するようになっている。１つ前のマイナーバージョン、ではないので注意されたし。
 
+直近のタグは、testcases_run.sh の 17 行目あたりで取っている。以下の行
+
+```bash
+  git fetch --all && git checkout $(git describe --tags --abbrev=0)
+```
+
+なお、これはマージしようとしている main ブランチ上のタグしかチェックしない点に注意が必要である。
+例えば v2.29.0 は OK なのだが、v2.29.1 はダメである。これは v2.29.1 は main ブランチではなく release-2.29 ブランチにしか乗っていないため。
+
 # kubevert
 
 .gitlab-ci/kubevert.yml
