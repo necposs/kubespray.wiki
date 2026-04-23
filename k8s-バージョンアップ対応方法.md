@@ -32,7 +32,7 @@ k8s バージョンに対応する各種モジュールバージョンを調べ�
 ## 手順2) checksums.yml の更新
 
 上述の通り、Kubernetes のマイナーバージョンを上げるには、checksums.yml に新バージョンのエントリを追加する必要がある。
-checksums.yml は [roles/kubespray-defaults/defaults/main/checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) にある。
+checksums.yml は [roles/kubespray_defaults/vars/main/checksums.yml](https://github.com/tmurakam/kubespray/blob/master/roles/kubespray_defaults/vars/main/checksums.yml) にある。
 本ファイルには、各種コンポーネントのバージョンとそのバイナリの sha256 ハッシュが記載されている。
 
 このファイルは、パッチバージョン更新については CI で自動更新してくれる(自動的に PR が発行される)のだが、マイナーバージョン更新についてはしてくれないので、手動で更新をかける必要がある。
