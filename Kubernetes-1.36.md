@@ -13,5 +13,5 @@ registry.k8s.io/pause:3.10.2
 registry.k8s.io/etcd:3.6.8-0
 ```
 
-* coredns が 1.13 -> 1.4 に上がった
+* coredns が 1.13 -> 1.14 に上がった
 * pause, etcd はパッチバージョンが上がった
