@@ -14,6 +14,7 @@
 
 * [[Kubernetes 1.34]]
 * [[Kubernetes 1.35]]
+* [[Kubernetes 1.36]]
 
 # Tests
 
