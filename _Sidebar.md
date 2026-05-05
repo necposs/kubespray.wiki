@@ -12,9 +12,9 @@
 
 ## Updating Kubernetes
 
-* [[Kubernetes 1.34]]
-* [[Kubernetes 1.35]]
 * [[Kubernetes 1.36]]
+* [[Kubernetes 1.35]]
+* [[Kubernetes 1.34]]
 
 # Tests
 
