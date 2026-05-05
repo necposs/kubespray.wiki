@@ -2,7 +2,7 @@
 
 * 1.36: https://github.com/kubernetes-sigs/kubespray/pull/13219
 * 1.35: https://github.com/kubernetes-sigs/kubespray/pull/12812 (by mzaian)
-* etcd 3.6 for k8s 1.34: https://github.com/kubernetes-sigs/kubespray/pull/12634
+* etcd 3.6: https://github.com/kubernetes-sigs/kubespray/pull/12634
 * 1.34: https://github.com/kubernetes-sigs/kubespray/pull/12549
 * 1.33: https://github.com/kubernetes-sigs/kubespray/pull/12199
 * 1.28: https://github.com/kubernetes-sigs/kubespray/pull/10390
