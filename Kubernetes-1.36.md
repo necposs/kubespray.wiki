@@ -1,5 +1,7 @@
 # Kubernetes 1.36 対応
 
+PR: https://github.com/kubernetes-sigs/kubespray/pull/13219
+
 ## 各コンポーネントのバージョン
 
 ```
